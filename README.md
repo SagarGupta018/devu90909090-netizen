@@ -131,3 +131,142 @@ A Python-based project focused on analyzing streetlight outage patterns, identif
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,50:7B4397,100:FF8C42&height=100&section=footer"/>
 
 </div>
+
+---
+
+<div align="center">
+
+# 🌟 MY DEVELOPER JOURNEY
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=My+Journey+is+Just+Getting+Started!;Learning+Python+Every+Day;Building+My+Technical+Skills;Growing+Towards+AI+%26+Data+Analytics"/>
+
+</div>
+
+---
+
+## 💡 What I Am Working On
+
+<table>
+<tr>
+<td width="50%">
+
+### 🐍 Python Programming
+
+- Understanding Python fundamentals
+- Practicing conditions and loops
+- Learning functions
+- Working with file handling
+- Solving coding problems
+
+</td>
+<td width="50%">
+
+### 📊 Data Analytics
+
+- Learning data concepts
+- Exploring Excel
+- Understanding SQL
+- Working with datasets
+- Improving analytical thinking
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏆 My Project Showcase
+
+<div align="center">
+
+<a href="https://github.com/devu90909090-netizen">
+
+<img src="https://img.shields.io/badge/PROJECT-01-blueviolet?style=for-the-badge"/>
+
+</a>
+
+### 🏙️ AI-Based Streetlight Outage Analysis System
+
+<img src="https://img.shields.io/badge/Domain-Smart%20City-blue?style=flat-square"/>
+<img src="https://img.shields.io/badge/Language-Python-yellow?style=flat-square"/>
+<img src="https://img.shields.io/badge/Interface-Streamlit-red?style=flat-square"/>
+
+An academic project focused on understanding streetlight outage patterns, identifying high-risk locations and supporting better maintenance planning.
+
+**Key Focus Areas**
+
+- Streetlight outage analysis
+- Area-wise failure patterns
+- High-risk location identification
+- Maintenance insights
+
+</div>
+
+---
+
+## 🎓 My Learning Roadmap
+
+<div align="center">
+
+| Status | Learning Area |
+|:---:|:---|
+| ✅ | MS Word Fundamentals |
+| ✅ | MS Excel Fundamentals |
+| ✅ | MS PowerPoint Fundamentals |
+| 🔄 | Python Programming Practice |
+| 🔄 | SQL & Database Concepts |
+| 🎯 | Data Analytics |
+| 🎯 | Artificial Intelligence |
+
+</div>
+
+---
+
+## ⚡ My GitHub Activity
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=devu90909090-netizen&theme=tokyo-night&hide_border=true&area=true"/>
+
+</div>
+
+---
+
+## 💻 Coding Mindset
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="280"/>
+
+### Code. Learn. Practice. Repeat.
+
+<img src="https://img.shields.io/badge/Consistency-100%25-success?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Growth-Mindset-blue?style=for-the-badge"/>
+
+</div>
+
+---
+
+## 📌 A Little More About My Goals
+
+- 🚀 Improve my programming skills.
+- 📈 Understand how data helps in decision-making.
+- 🤝 Learn through teamwork and practical projects.
+- 🌍 Explore real-world technology applications.
+- 🎯 Become a skilled AI and Data Analytics professional.
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=F7B42C&center=true&vCenter=true&width=600&lines=Thank+You+For+Visiting!;Let's+Learn+And+Grow+Together!;See+You+In+The+Next+Project!"/>
+
+<br/>
+
+### ⭐ Thanks for scrolling till the end!
+
+**Made with curiosity, learning and consistency.**
+
+</div>
+
+---
